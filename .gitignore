@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+app/build/
+app/.dart_tool/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local data and trained artifacts (may contain biometric information)
+.dvc/config.local
+data/
+resultados/
+resultados_*/
+*.keras
+*.pth
+*.pt
+*.ckpt
+api/clases.json
+api/Git-*.exe
+sujetos.csv
+dataset_aliases.local.json
+*.csv
